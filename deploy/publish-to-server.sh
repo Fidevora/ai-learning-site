@@ -21,6 +21,9 @@ rsync -avz --delete \
   --exclude ".git/" \
   --exclude ".github/" \
   --exclude "deploy/" \
+  --exclude "node_modules/" \
+  --exclude "dist/" \
+  --exclude "app.concat.js" \
   --exclude ".DS_Store" \
   ./ "${REMOTE}:${REMOTE_DIR}/"
 
