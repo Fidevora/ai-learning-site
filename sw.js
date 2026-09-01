@@ -1,6 +1,6 @@
-const CACHE_NAME = "ai-learning-v1";
+const CACHE_NAME = "ai-learning-v2";
 
-const PRECACHE_ASSETS = ["/", "/index.html", "/styles.css", "/manifest.json"];
+const PRECACHE_ASSETS = ["/", "/index.html", "/execution-management/", "/styles.css", "/manifest.json"];
 
 /* Runtime cache patterns — JS/CSS with content hash are cached on first fetch */
 const RUNTIME_CACHE_PATTERNS = [/\.(js|css|json|html|jpg|png|svg)$/];
