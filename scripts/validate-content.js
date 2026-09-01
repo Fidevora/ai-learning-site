@@ -101,7 +101,7 @@ function validateKeyFiles() {
 
   const html = readText("index.html");
   ["FAQPage", "LearningResource", "SoftwareSourceCode"].forEach((schemaType) => {
-    if (!html.includes(`\"@type\": \"${schemaType}\"`)) fail(`index.html 缺少 ${schemaType} 结构化数据`);
+    if (!html.includes(`"@type": "${schemaType}"`)) fail(`index.html 缺少 ${schemaType} 结构化数据`);
   });
 
   const sitemap = readText("sitemap.xml");
@@ -122,27 +122,31 @@ function validateResourceRadar() {
     if (items.length < 10) fail("resource-radar 至少应包含 10 个资源");
     items.forEach((item, index) => {
       const prefix = `resource-radar[${index}]`;
-      ["name", "url", "type", "license", "licenseSpdx", "lastVerified", "source", "action", "useFor", "adapt"].forEach((field) => {
-        if (!item[field]) fail(`${prefix}.${field} 缺失`);
-      });
+      ["name", "url", "type", "license", "licenseSpdx", "lastVerified", "source", "action", "useFor", "adapt"].forEach(
+        (field) => {
+          if (!item[field]) fail(`${prefix}.${field} 缺失`);
+        }
+      );
       if (!isValidUrl(item.url)) fail(`${prefix}.url 必须是 http/https URL`);
       if (!isValidDate(item.lastVerified)) fail(`${prefix}.lastVerified 必须是 YYYY-MM-DD`);
     });
   } else {
     const match = app.match(/const resourceRadarItems = \[([\s\S]*?)\n\];\n\nconst agentRoleCategories/);
     if (!match) {
-    fail("app.js 缺少 resourceRadarItems 数据");
-    return;
+      fail("app.js 缺少 resourceRadarItems 数据");
+      return;
     }
 
     const body = match[1];
-    const itemBlocks = body.split(/\n  \{/).slice(1);
+    const itemBlocks = body.split(/\n {2}\{/).slice(1);
     if (itemBlocks.length < 10) fail("resourceRadarItems 至少应包含 10 个资源");
     itemBlocks.forEach((block, index) => {
       const prefix = `resourceRadarItems[${index}]`;
-      ["name", "url", "type", "license", "licenseSpdx", "lastVerified", "source", "action", "useFor", "adapt"].forEach((field) => {
-        if (!new RegExp(`${field}:\\s*\"[^\"]+\"`).test(block)) fail(`${prefix}.${field} 缺失`);
-      });
+      ["name", "url", "type", "license", "licenseSpdx", "lastVerified", "source", "action", "useFor", "adapt"].forEach(
+        (field) => {
+          if (!new RegExp(`${field}:\\s*"[^"]+"`).test(block)) fail(`${prefix}.${field} 缺失`);
+        }
+      );
       const url = block.match(/url:\s*"([^"]+)"/)?.[1];
       if (!isValidUrl(url)) fail(`${prefix}.url 必须是 http/https URL`);
       const verified = block.match(/lastVerified:\s*"([^"]+)"/)?.[1];
@@ -159,7 +163,7 @@ function validateResourceRadar() {
     "copy-resource-card",
     "copy-resource-contribution",
     "buildResourceRadarText",
-    "buildResourceContributionText"
+    "buildResourceContributionText",
   ].forEach((needle) => {
     if (!html.includes(needle) && !app.includes(needle)) fail(`资源雷达缺少筛选或复制能力：${needle}`);
   });
@@ -195,16 +199,16 @@ function validateProjectChallenges() {
   } else {
     const match = app.match(/const projects = \[([\s\S]*?)\n\];\n\nconst ranks/);
     if (!match) {
-    fail("app.js 缺少 projects 挑战数据");
-    return;
+      fail("app.js 缺少 projects 挑战数据");
+      return;
     }
 
-    const blocks = match[1].split(/\n  \{/).slice(1);
+    const blocks = match[1].split(/\n {2}\{/).slice(1);
     if (blocks.length < 12) fail("projects 至少应包含 12 个项目挑战");
     blocks.forEach((block, index) => {
       const prefix = `projects[${index}]`;
       ["title", "level", "time", "desc", "check"].forEach((field) => {
-        if (!new RegExp(`${field}:\\s*\"[^\"]+\"`).test(block)) fail(`${prefix}.${field} 缺失`);
+        if (!new RegExp(`${field}:\\s*"[^"]+"`).test(block)) fail(`${prefix}.${field} 缺失`);
       });
       ["tools", "tasks", "deliverables"].forEach((field) => {
         if (!new RegExp(`${field}:\\s*\\[[^\\]]+\\]`).test(block)) fail(`${prefix}.${field} 必须是非空数组`);
