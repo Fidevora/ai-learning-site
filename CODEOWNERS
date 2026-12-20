@@ -1,12 +1,12 @@
-# CODEOWNERS - PR review rules for happywa147 repos
+# CODEOWNERS - PR review rules for Fidevora repos
 # All changes require review by the owner
 
 # Default - all files require owner review
-* @happywa147
+* @Fidevora
 
 # Critical paths - stricter review
-.github/workflows/ @happywa147
-docker-compose*.yml @happywa147
-Dockerfile @happywa147
-requirements.txt @happywa147
-.env* @happywa147
+.github/workflows/ @Fidevora
+docker-compose*.yml @Fidevora
+Dockerfile @Fidevora
+requirements.txt @Fidevora
+.env* @Fidevora
