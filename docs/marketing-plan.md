@@ -451,7 +451,7 @@ SEO   │ 基础  │ 持续  │ 持续  │ 持续  │ 持续  │ 持续
 完全免费，代码开源（MIT），欢迎来玩，也欢迎贡献内容 🙌
 
 🔗 网站：https://ai.mynaxis.com
-📦 GitHub：https://github.com/happywa147/ai-learning-site
+📦 GitHub：https://github.com/Fidevora/ai-learning-site
 
 如果觉得有用，麻烦点个 Star ⭐，这是对我最大的支持！
 ```

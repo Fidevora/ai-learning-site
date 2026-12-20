@@ -27,7 +27,7 @@
 
 ```bash
 # 1. Fork 并克隆仓库
-git clone https://github.com/happywa147/ai-learning-site.git
+git clone https://github.com/Fidevora/ai-learning-site.git
 cd ai-learning-site
 
 # 2. 安装依赖
@@ -184,6 +184,6 @@ ai-learning-site/
 
 ## 获取帮助
 
-- 在 GitHub 上提 [Issue](https://github.com/happywa147/ai-learning-site/issues)
+- 在 GitHub 上提 [Issue](https://github.com/Fidevora/ai-learning-site/issues)
 - 网站内「反馈循环」模块可提交使用反馈
-- 联系维护者：舰理 Lonny（GitHub: happywa147，Gitee: neomerc）
+- 联系维护者：舰理 Lonny（GitHub: Fidevora，Gitee: neomerc）

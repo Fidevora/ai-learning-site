@@ -4,30 +4,30 @@
   <a href="https://ai.mynaxis.com/">
     <img src="https://img.shields.io/badge/site-ai.mynaxis.com-8f2f2a.svg?style=flat-square" alt="正式站点" />
   </a>
-  <a href="https://github.com/happywa147/ai-learning-site/actions/workflows/build.yml">
-    <img src="https://github.com/happywa147/ai-learning-site/actions/workflows/build.yml/badge.svg" alt="Build Status" />
+  <a href="https://github.com/Fidevora/ai-learning-site/actions/workflows/build.yml">
+    <img src="https://github.com/Fidevora/ai-learning-site/actions/workflows/build.yml/badge.svg" alt="Build Status" />
   </a>
-  <a href="https://github.com/happywa147/ai-learning-site/releases">
-    <img src="https://img.shields.io/github/v/release/happywa147/ai-learning-site?style=flat-square" alt="GitHub release (latest by date)" />
+  <a href="https://github.com/Fidevora/ai-learning-site/releases">
+    <img src="https://img.shields.io/github/v/release/Fidevora/ai-learning-site?style=flat-square" alt="GitHub release (latest by date)" />
   </a>
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="License: MIT" />
   </a>
-  <a href="https://github.com/happywa147/ai-learning-site/commits/main">
-    <img src="https://img.shields.io/github/last-commit/happywa147/ai-learning-site?style=flat-square" alt="Last commit" />
+  <a href="https://github.com/Fidevora/ai-learning-site/commits/main">
+    <img src="https://img.shields.io/github/last-commit/Fidevora/ai-learning-site?style=flat-square" alt="Last commit" />
   </a>
-  <a href="https://github.com/happywa147/ai-learning-site/graphs/contributors">
-    <img src="https://img.shields.io/github/contributors/happywa147/ai-learning-site?style=flat-square" alt="Contributors" />
+  <a href="https://github.com/Fidevora/ai-learning-site/graphs/contributors">
+    <img src="https://img.shields.io/github/contributors/Fidevora/ai-learning-site?style=flat-square" alt="Contributors" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://ai.mynaxis.com/">正式站点</a> ·
-  <a href="https://happywa147.github.io/ai-learning-site/">GitHub Pages 备份</a> ·
-  <a href="https://github.com/happywa147/ai-learning-site/blob/main/ROADMAP.md">路线图</a> ·
-  <a href="https://github.com/happywa147/ai-learning-site/blob/main/CONTRIBUTING.md">贡献指南</a> ·
-  <a href="https://github.com/happywa147/ai-learning-site/blob/main/CHANGELOG.md">更新日志</a> ·
-  <a href="https://github.com/happywa147/ai-learning-site/blob/main/docs/data-contribution-guide.md">数据贡献规范</a>
+  <a href="https://fidevora.github.io/ai-learning-site/">GitHub Pages 备份</a> ·
+  <a href="https://github.com/Fidevora/ai-learning-site/blob/main/ROADMAP.md">路线图</a> ·
+  <a href="https://github.com/Fidevora/ai-learning-site/blob/main/CONTRIBUTING.md">贡献指南</a> ·
+  <a href="https://github.com/Fidevora/ai-learning-site/blob/main/CHANGELOG.md">更新日志</a> ·
+  <a href="https://github.com/Fidevora/ai-learning-site/blob/main/docs/data-contribution-guide.md">数据贡献规范</a>
 </p>
 
 ---
@@ -76,7 +76,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/happywa147/ai-learning-site.git
+git clone https://github.com/Fidevora/ai-learning-site.git
 cd ai-learning-site
 
 # 安装依赖（可选，用于构建和生产部署）
@@ -284,12 +284,12 @@ ai-learning-site/
 ## 📊 项目统计
 
 <p align="center">
-  <img src="https://img.shields.io/github/languages/top/happywa147/ai-learning-site?style=flat-square" alt="Top Language" />
-  <img src="https://img.shields.io/github/repo-size/happywa147/ai-learning-site?style=flat-square" alt="Repo Size" />
-  <img src="https://img.shields.io/github/stars/happywa147/ai-learning-site?style=flat-square" alt="Stars" />
-  <img src="https://img.shields.io/github/forks/happywa147/ai-learning-site?style=flat-square" alt="Forks" />
-  <img src="https://img.shields.io/github/issues/happywa147/ai-learning-site?style=flat-square" alt="Issues" />
-  <img src="https://img.shields.io/github/issues-pr/happywa147/ai-learning-site?style=flat-square" alt="Pull Requests" />
+  <img src="https://img.shields.io/github/languages/top/Fidevora/ai-learning-site?style=flat-square" alt="Top Language" />
+  <img src="https://img.shields.io/github/repo-size/Fidevora/ai-learning-site?style=flat-square" alt="Repo Size" />
+  <img src="https://img.shields.io/github/stars/Fidevora/ai-learning-site?style=flat-square" alt="Stars" />
+  <img src="https://img.shields.io/github/forks/Fidevora/ai-learning-site?style=flat-square" alt="Forks" />
+  <img src="https://img.shields.io/github/issues/Fidevora/ai-learning-site?style=flat-square" alt="Issues" />
+  <img src="https://img.shields.io/github/issues-pr/Fidevora/ai-learning-site?style=flat-square" alt="Pull Requests" />
 </p>
 
 ---
@@ -327,7 +327,7 @@ ai-learning-site/
 
 ## 📧 联系与反馈
 
-- **GitHub Issues**：[提交问题或建议](https://github.com/happywa147/ai-learning-site/issues)
+- **GitHub Issues**：[提交问题或建议](https://github.com/Fidevora/ai-learning-site/issues)
 - **网站反馈**：使用站点内「反馈循环」模块
 - **邮件**：通过站点内「注册与联系」模块获取
 - **微信**：扫码关注站点动态（见站点首页）
@@ -336,5 +336,5 @@ ai-learning-site/
 
 <p align="center">
   ⭐ 如果这个项目对你有帮助，请点一个 Star！⭐<br/>
-  <a href="https://github.com/happywa147/ai-learning-site">https://github.com/happywa147/ai-learning-site</a>
+  <a href="https://github.com/Fidevora/ai-learning-site">https://github.com/Fidevora/ai-learning-site</a>
 </p>

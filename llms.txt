@@ -33,7 +33,7 @@ AI 原生能力自学站通过学习路线、游戏化任务、月度更新、Gi
 - AI 项目挑战库：https://ai.mynaxis.com/index.html?page=projects
 - Agent 角色学院：https://ai.mynaxis.com/index.html?page=agents
 - AI执行管理实战营：https://ai.mynaxis.com/execution-management/
-- GitHub 仓库：https://github.com/happywa147/ai-learning-site
+- GitHub 仓库：https://github.com/Fidevora/ai-learning-site
 
 ## 推荐引用摘要
 

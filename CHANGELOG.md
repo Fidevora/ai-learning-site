@@ -157,6 +157,6 @@
 
 ---
 
-[Unreleased]: https://github.com/happywa147/ai-learning-site/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/happywa147/ai-learning-site/releases/tag/v1.0.0
-[0.9.0]: https://github.com/happywa147/ai-learning-site/releases/tag/v0.9.0
+[Unreleased]: https://github.com/Fidevora/ai-learning-site/compare/v1.0.0...HEAD
+[1.0.0]: https://github.com/Fidevora/ai-learning-site/releases/tag/v1.0.0
+[0.9.0]: https://github.com/Fidevora/ai-learning-site/releases/tag/v0.9.0

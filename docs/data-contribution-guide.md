@@ -387,7 +387,7 @@ git commit -m "feat: 新增 XXX 路线/模块/模型数据
 
 ## 提问与帮助
 
-- 在 GitHub 上提 [Issue](https://github.com/happywa147/ai-learning-site/issues)
+- 在 GitHub 上提 [Issue](https://github.com/Fidevora/ai-learning-site/issues)
 - 选择「数据贡献」模板
 - 说明你想贡献的内容类型和大致思路
 
@@ -395,4 +395,4 @@ git commit -m "feat: 新增 XXX 路线/模块/模型数据
 
 ---
 
-_本文档随项目迭代更新，最新版本请查看 [docs/data-contribution-guide.md](https://github.com/happywa147/ai-learning-site/blob/main/docs/data-contribution-guide.md)_
+_本文档随项目迭代更新，最新版本请查看 [docs/data-contribution-guide.md](https://github.com/Fidevora/ai-learning-site/blob/main/docs/data-contribution-guide.md)_
